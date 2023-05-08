@@ -39,7 +39,7 @@ This is a comprehensive list of all the VoiceAttack variables that are either us
 
 **`default value: False`**
 
-**`user can set value: `False` (only)`**
+**`user can set value: False (only)`**
 
 A global boolean variable to indicate that a continuing ChatGPT session is currently active. Setting this to `False` will end a continuing chat session. Profiles may set this `False` to control session ending, but only the plugin should ever set this to `True`.
 <br /><br />*<a href="#OpenAI_Listening">`OpenAI_Listening#`</a> is directly tied to this boolean variable value and will become `False` if this boolean is False.*
@@ -56,7 +56,7 @@ A global boolean variable to indicate that a continuing ChatGPT session is curre
 
 **`default value: False`**
 
-**`user can set value: `False` (only)`**
+**`user can set value: False (only)`**
 
 A global boolean variable to indicate that ChatGPT is currently listening for user input.  When `True`, listening is on. Setting this to `False` will end listening in the GetInput loop, either ending chat, returning to get new input, or returning to a 'wait to continue' loop. Profiles may set this `False` to ending a GetInput phase of the plugin, but only the plugin should ever set this to `True`.
 <br /><br />*<a href="#OpenAI_Chatting">`OpenAI_Chatting#`</a> is directly tied to this boolean variable value and if it is set to False, this boolean will also be set to False.*
@@ -73,7 +73,7 @@ A global boolean variable to indicate that ChatGPT is currently listening for us
 
 **`default value: False`**
 
-**`user can set value: `False` (only)`**
+**`user can set value: False (only)`**
 
 A global boolean variable to indicate that a continuing ChatGPT session is currently waiting until a profile sets this boolean to False. Setting this to `False` will continue a ChatGPT session to the GetInput phase, if <a href="#OpenAI_UserInput">`OpenAI_UserInput`</a> has been set already, that will be used as the input. Profiles may set this `False` to control session flow, but only the plugin should ever set this to `True`.
 <br /><br />*<a href="#OpenAI_ExternalContinue">`OpenAI_ExternalContinue`</a> and <a href="#OpenAI_ExternalContinue_Unstoppable">`OpenAI_ExternalContinue_Unstoppable`</a> are booleans related to this External Continue option.*
@@ -118,7 +118,7 @@ A global boolean variable for outputting debug and informational messages to the
 
 **`default value: False`**
 
-**`user can set value: `False` (only)`**
+**`user can set value: False (only)`**
 
 A global boolean variable to indicate that OpenAI Moderation has flagged the supplied input as inappropriate following a return from a 'Moderation' context plugin call. Setting this to `False` will have no effect, and serves only to reset the flag as desired by profiles for variable or flow control in command systems using 'Moderation' plugin context. The plugin sets this boolean to `False` at the beginning of any Moderation context plugin call, it **never** reads it or clears it to `Not set`. Profiles may set this `False` to control session flow or merely reset, but only the plugin should ever set this to `True`.
 <br /><br />*<a href="#OpenAI_TTS_ContentFlagged">`OpenAI_TTS_ContentFlagged`</a> is a text-to-speech variable related to Moderation context plugin calls.*
@@ -151,7 +151,7 @@ A global boolean variable to indicate that the OpenAI plugin should return the G
 
 **`default value: False`**
 
-**`user can set value: `False` (read only)`**
+**`user can set value: False (read only)`**
 
 A global boolean variable to indicate that an error has occurred in the most recent OpenAI plugin call (not neccessarily *every* concurrent plugin call). Setting this to `False` in profiles will have no effect, and serves only to reset the flag as desired by profiles for variable or flow control in command systems.  The required OpenAI Speech command will only speak that an error has occurred if `True` when executed, and then reset this to False.  Profiles may set this `False` to control session flow, such as before calling the Speech command to ensure it will execute, but only the plugin should ever set this to `True`. The plugin **always** sets this variable to `False` at the beginning of every plugin call regardless of the context.
 <br /><br />
