@@ -65,6 +65,10 @@ Almost as capable as Davinci Codex, but slightly faster. This speed advantage ma
 
 Most capable Codex model. Particularly good at translating natural language to code. In addition to completing code, also supports inserting completions within code.
 
+<br /><br />
+
+ &nbsp; &nbsp; &nbsp; | &nbsp; [(table of contents)](Home#Table-of-Contents) &nbsp; | &nbsp; [(back to top)](#) &nbsp; |
+
 <br />
 
 ---
@@ -107,4 +111,4 @@ Same capabilities as the base gpt-4 mode but with 4x the context length. Will be
 
 <br />
 
-| [(back to top)](#) |
+ &nbsp; &nbsp; &nbsp; | &nbsp; [(table of contents)](Home#Table-of-Contents) &nbsp; | &nbsp; [(back to top)](#) &nbsp; |
