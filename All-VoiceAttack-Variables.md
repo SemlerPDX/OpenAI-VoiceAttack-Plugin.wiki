@@ -1288,7 +1288,7 @@ A global text variable that can be optionally set by the user to provide a custo
 
 #### `OpenAI_TTS_ContentFlagged`
 
-**Text-to-Speech File Delete Failure Message**
+**Text-to-Speech Moderation Content Flagged Message**
 
 **`default value: "The input provided has been flagged as inappropriate."`**
 
