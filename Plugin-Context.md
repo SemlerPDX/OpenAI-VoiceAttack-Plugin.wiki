@@ -188,7 +188,7 @@ graph LR;
 
 **<a href="All-VoiceAttack-Variables#openai_responsecode">`OpenAI_ResponseCode`</a> value: `Code blocks culled from ChatGPT (TTS) Response(s)`**
 
-**<a href="All-VoiceAttack-Variables#openai_responselinks">`OpenAI_ResponseLinks`</a> value: `Hyperlinks culled from ChatGPT (TTS) Response(s), ";" (semicolon delimited)`**
+**<a href="All-VoiceAttack-Variables#openai_responselinks">`OpenAI_ResponseLinks`</a> value: `Hyperlinks culled from ChatGPT (TTS) Response(s), ";" (semicolon) delimited`**
 
 
 <br />**DESCRIPTION:**<br />
@@ -406,7 +406,7 @@ Send an audio Transcription or Translation request to the OpenAI Whisper API, wh
 
 **RETURNS:**
 
-**<a href="All-VoiceAttack-Variables#openai_response">`OpenAI_Response`</a> value: `URL hyperlinks to Images, ";" (semicolon delimited)`**
+**<a href="All-VoiceAttack-Variables#openai_response">`OpenAI_Response`</a> value: `URL hyperlinks to Images, ";" (semicolon) delimited`**
 
 <br />**DESCRIPTION:**<br />
 Send an image request to the OpenAI Dall-E API, which uses artificial intelligence to generate, variate, and edit images. When no modifier is used, it is the same as using a `DallE.Generation` context. You must provide a user input prompt value contained in the <a href="All-VoiceAttack-Variables#openai_userinput">`OpenAI_UserInput`</a> text variable prior to executing a `DallE.Generation` or `DallE.Editing` plugin call. Using the `.Bytes` context modifier is an Upload (Bytes) option which can reduce the overhead of reading an image file from disk and transferring it over the internet, since it is directly uploading the binary data of the image. This can potentially result in faster response times and lower data transfer costs on average. Responses will always be in URL form, separated by `";"` (semicolon), making it very easy to present these choices in a VoiceAttack 'Get Choice' action, which creates its lists of choices from values separated by `";"` (semicolon).
