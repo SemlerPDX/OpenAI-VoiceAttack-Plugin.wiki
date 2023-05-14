@@ -1234,7 +1234,7 @@ A global text variable containing the value of an example Chatbot output prompt 
 
 ---
 
-### Text-to-Speech Variables (Special)
+## Text-to-Speech Variables (Special)
 
 <br />
 
