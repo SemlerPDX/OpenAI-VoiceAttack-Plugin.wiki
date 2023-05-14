@@ -516,6 +516,7 @@ Send a file request to the OpenAI Files API. The functions are as plain as the c
 <br /> *- Input / Output -*
 - <a href="All-VoiceAttack-Variables#openai_response">`OpenAI_Response`</a>
 - <a href="All-VoiceAttack-Variables#openai_tts_response">`OpenAI_TTS_Response`</a>
+- <a href="All-VoiceAttack-Variables#openai_filename">`OpenAI_FileName`</a> *(context modifier `.Delete` only)*
 - <a href="All-VoiceAttack-Variables#openai_filepath">`OpenAI_FilePath`</a> *(context modifier `.Upload` only)*
 <br /> *- Text-to-Speech Phrase Options -*
 - <a href="All-VoiceAttack-Variables#openai_tts_listsuccess">`OpenAI_TTS_ListSuccess`</a>
