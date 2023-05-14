@@ -184,7 +184,12 @@ graph LR;
 
 **<a href="All-VoiceAttack-Variables#openai_response">`OpenAI_Response`</a> value: `ChatGPT Response(s)`**
 
-**<a href="All-VoiceAttack-Variables#openai_tts_response">`OpenAI_TTS_Response`</a> value: `ChatGPT Response(s) post-processed [i.e. "4.1ft (1.2m)" into "4.1 feet, or 1.2 meters"]`**
+**<a href="All-VoiceAttack-Variables#openai_tts_response">`OpenAI_TTS_Response`</a> value: `ChatGPT Response(s) post-processed [code blocks/URL's culled]`**
+
+**<a href="All-VoiceAttack-Variables#openai_responsecode">`OpenAI_ResponseCode`</a> value: `Code blocks culled from ChatGPT (TTS) Response(s)`**
+
+**<a href="All-VoiceAttack-Variables#openai_responselinks">`OpenAI_ResponseLinks`</a> value: `Hyperlinks culled from ChatGPT (TTS) Response(s), ";" (semicolon delimited)`**
+
 
 <br />**DESCRIPTION:**<br />
 Send a ChatGPT request to the OpenAI API and get a response tailored by the System Prompt (and input/output examples, if any) for the input prompt which was sent. When `Whisper.` is used with no modifier of type, it is the same as using a `Whisper.Transcribe.` context modifier. The primary design of the `ChatGPT` context is for vocal conversations with OpenAI's ChatGPT system, where responses are spoken using text-to-speech. This context will use a very specialized method that allows for several modifications to the manner in which it functions, from the way it gathers input to the way it presents responses, giving full control to profile builders to customize the flow and actions at each phase of a single or looping session ChatGPT Request. With no additional context modifiers, `ChatGPT` context will send a single chat request to the OpenAI API using the supplied input (if provided), using the specified parameters (optional). Valid responses will execute a Text-to-Speech command in VoiceAttack to speak the response if allowed.
