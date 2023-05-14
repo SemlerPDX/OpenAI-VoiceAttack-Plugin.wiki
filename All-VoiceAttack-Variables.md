@@ -58,7 +58,7 @@ A global boolean variable to indicate that a continuing ChatGPT session is curre
 
 **`user can set value: False (only)`**
 
-A global boolean variable to indicate that ChatGPT is currently listening for user input.  When `True`, listening is on. Setting this to `False` will end listening in the GetInput loop, either ending chat, returning to get new input, or returning to a 'wait to continue' loop. Profiles may set this `False` to ending a GetInput phase of the plugin, but only the plugin should ever set this to `True`.
+A global boolean variable to indicate that ChatGPT is currently listening for user input.  When `True`, listening is on. Setting this to `False` will end listening in the GetInput loop, either ending chat, returning to get new input, or returning to a 'wait to continue' loop. Profiles may set this `False` to end the GetInput phase of a `ChatGPT` context plugin call, but only the plugin should ever set this to `True`.
 <br /><br />*<a href="#OpenAI_Chatting">`OpenAI_Chatting#`</a> is directly tied to this boolean variable value and if it is set to False, this boolean will also be set to False.*
 
 <br />
