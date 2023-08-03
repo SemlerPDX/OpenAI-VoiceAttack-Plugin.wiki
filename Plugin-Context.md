@@ -206,8 +206,8 @@ The plugin will begin the default or custom Listen and/or Dictation Stop command
 - <a href="All-VoiceAttack-Variables#openai_error">`OpenAI_Error`</a>
 <br /> *- State Booleans -*
 - <a href="All-VoiceAttack-Variables#openai_listening">`OpenAI_Listening#`</a>
-- <a href="All-VoiceAttack-Variables#openai_listening">`OpenAI_Chatting#`</a>
-- <a href="All-VoiceAttack-Variables#openai_listening">`OpenAI_ChatWaiting#`</a>
+- <a href="All-VoiceAttack-Variables#openai_chatting">`OpenAI_Chatting#`</a>
+- <a href="All-VoiceAttack-Variables#openai_chatwaiting">`OpenAI_ChatWaiting#`</a>
 <br /> *- Input / Output -*
 - <a href="All-VoiceAttack-Variables#openai_response">`OpenAI_Response`</a>
 - <a href="All-VoiceAttack-Variables#openai_responsecode">`OpenAI_ResponseCode`</a>
@@ -234,7 +234,7 @@ The plugin will begin the default or custom Listen and/or Dictation Stop command
 - <a href="All-VoiceAttack-Variables#openai_listentimeout_initialseconds">`OpenAI_ListenTimeout_InitialSeconds`</a>
 - <a href="All-VoiceAttack-Variables#openai_listentimeout_seconds">`OpenAI_ListenTimeout_Seconds`</a>
 <br /> *- External Commands Options -*
-- <a href="All-VoiceAttack-Variables#openai_command_dictationstart">`OpenAI_Command_ExternalResponder`</a>
+- <a href="All-VoiceAttack-Variables#openai_command_externalresponder">`OpenAI_Command_ExternalResponder`</a>
 - <a href="All-VoiceAttack-Variables#openai_command_dictationstart">`OpenAI_Command_DictationStart`</a>
 - <a href="All-VoiceAttack-Variables#openai_command_dictationstop">`OpenAI_Command_DictationStop`</a>
 - <a href="All-VoiceAttack-Variables#openai_command_speech">`OpenAI_Command_Speech`</a>
@@ -309,8 +309,8 @@ A Raw ChatGPT call (or Session) is a very trimmed down version of the full-featu
 <br />***VoiceAttack Variables used:***
 - <a href="All-VoiceAttack-Variables#openai_error">`OpenAI_Error`</a>
 <br /> *- State Booleans -*
-- <a href="All-VoiceAttack-Variables#openai_listening">`OpenAI_Chatting#`</a>
-- <a href="All-VoiceAttack-Variables#openai_listening">`OpenAI_ChatWaiting#`</a>
+- <a href="All-VoiceAttack-Variables#openai_chatting">`OpenAI_Chatting#`</a>
+- <a href="All-VoiceAttack-Variables#openai_chatwaiting">`OpenAI_ChatWaiting#`</a>
 <br /> *- Input / Output -*
 - <a href="All-VoiceAttack-Variables#openai_response">`OpenAI_Response`</a>
 - <a href="All-VoiceAttack-Variables#openai_userinput">`OpenAI_UserInput`</a>
@@ -320,7 +320,7 @@ A Raw ChatGPT call (or Session) is a very trimmed down version of the full-featu
 - <a href="All-VoiceAttack-Variables#openai_externalcontinue">`OpenAI_ExternalContinue`</a> *(only available for `.Session` context calls)*
 - <a href="All-VoiceAttack-Variables#openai_externalcontinue_unstoppable">`OpenAI_ExternalContinue_Unstoppable`</a> *(only available for `.Session` context calls)*
 <br /> *- External Commands Options -*
-- <a href="All-VoiceAttack-Variables#openai_command_dictationstart">`OpenAI_Command_ExternalResponder`</a>
+- <a href="All-VoiceAttack-Variables#openai_command_externalresponder">`OpenAI_Command_ExternalResponder`</a>
 <br /> *- Call Parameters -*
 - <a href="All-VoiceAttack-Variables#openai_model">`OpenAI_Model`</a>
 - <a href="All-VoiceAttack-Variables#openai_maxtokens">`OpenAI_MaxTokens`</a>
