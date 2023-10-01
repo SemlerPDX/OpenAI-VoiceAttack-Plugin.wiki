@@ -970,6 +970,12 @@ A global text variable providing the current full version number in string forma
 
 <br />
 
+**The current version of this plugin can be scraped from the following page:** <br />
+<a href="https://veterans-gaming.com/semlerpdx/vglabs/downloads/voiceattack-plugin-openai/version.html">`https://veterans-gaming.com/semlerpdx/vglabs/downloads/voiceattack-plugin-openai/version.html`</a><br />
+
+
+<br />
+
 ---
 
 <div id="OpenAI_Plugin_ConfigFolderPath" />
